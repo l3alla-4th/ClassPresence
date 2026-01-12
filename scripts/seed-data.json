@@ -1,0 +1,14 @@
+{
+  "users": [
+    { "email": "jules.student@example.com", "role": "student", "pin": "2580" },
+    { "email": "lea.prof@example.com", "role": "professor", "pin": "8345" },
+    { "email": "claire.admin@example.com", "role": "admin", "pin": "4409" }
+  ],
+  "courses": [
+    { "code": "MATH101", "title": "Probabilites" },
+    { "code": "PHY220", "title": "Optique" }
+  ],
+  "sessions": [
+    { "courseCode": "MATH101", "room": "A104", "start": "2026-01-10T08:00:00Z", "end": "2026-01-10T10:00:00Z" }
+  ]
+}

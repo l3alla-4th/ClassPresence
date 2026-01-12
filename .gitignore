@@ -1,0 +1,31 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Vite builds
+apps/web/dist/
+apps/web/.vite/
+
+# Editor
+.vscode/
+.DS_Store
+
+# Env files
+.env
+apps/web/.env
+
+# Tests & coverage
+coverage/
+apps/web/coverage/
+
+# Python
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.venv/
+
+# Capacitor native outputs
+android/
+ios/
+
+# Supabase
+supabase/.temp/

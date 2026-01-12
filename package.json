@@ -1,0 +1,25 @@
+{
+  "name": "classpresence",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev:web": "npm run dev --workspace web",
+    "build:web": "npm run build --workspace web",
+    "lint": "npm run lint --workspace web",
+    "format": "npm run format --workspace web",
+    "typecheck": "npm run typecheck --workspace web",
+    "test:web": "npm run test --workspace web",
+    "dev:backend": "node scripts/run-backend.mjs",
+    "dev": "concurrently -c green,blue -n web,api npm:dev:web npm:dev:backend",
+    "check": "npm run lint && npm run typecheck && npm run test:web -- --run",
+    "build": "npm run build:web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

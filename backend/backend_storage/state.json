@@ -1,0 +1,84 @@
+{
+  "users": [
+    {
+      "identifier": "student-42",
+      "password": "demo",
+      "role": "student",
+      "pin": "420420",
+      "fullName": "Etudiant Demo"
+    },
+    {
+      "identifier": "prof-jacob",
+      "password": "demo",
+      "role": "professor",
+      "pin": "135135",
+      "fullName": "Prof Jacob"
+    },
+    {
+      "identifier": "salah@gmail.com",
+      "password": "1234",
+      "role": "student",
+      "fullName": "salah allalou",
+      "pin": "576118"
+    },
+    {
+      "identifier": "amine@gmail.com",
+      "password": "1234",
+      "role": "professor",
+      "fullName": "amine ali",
+      "pin": "882277"
+    },
+    {
+      "identifier": "prof@gmail.com",
+      "password": "1234",
+      "role": "professor",
+      "fullName": "prof",
+      "pin": "1214",
+      "center": null,
+      "group": null,
+      "branch": null
+    }
+  ],
+  "sessions": [
+    {
+      "id": "session-mka220pd-jd6y",
+      "course_code": "m",
+      "room": "cd",
+      "start": "2026-01-11T18:15:00.000Z",
+      "end": "2026-01-11T19:16:00.000Z",
+      "title": "m",
+      "status": "live",
+      "anchor": {
+        "latitude": 33.69529299999999,
+        "longitude": -7.378021348152424
+      }
+    },
+    {
+      "id": "session-mkak8044-tgsm",
+      "course_code": "h",
+      "room": "n",
+      "start": "2026-01-13T13:00:00.000Z",
+      "end": "2026-01-13T13:30:00.000Z",
+      "title": "n",
+      "status": "scheduled"
+    }
+  ],
+  "attendance": [
+    {
+      "sessionId": "session-mka220pd-jd6y",
+      "userId": "student-42",
+      "gpsValidated": true,
+      "biometricValidated": true,
+      "timestamp": "2026-01-12T01:22:27.682Z",
+      "fullyValidated": true
+    },
+    {
+      "sessionId": "session-mka220pd-jd6y",
+      "userId": "salah@gmail.com",
+      "gpsValidated": true,
+      "biometricValidated": true,
+      "timestamp": "2026-01-12T01:29:04.441Z",
+      "fullyValidated": true
+    }
+  ]
+}
