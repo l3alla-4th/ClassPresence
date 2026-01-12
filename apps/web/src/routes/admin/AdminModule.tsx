@@ -40,7 +40,7 @@ const AdminModule = () => {
         </div>
       </Card>
       <Card title="Code professeur" description="À communiquer aux enseignants souhaitant ouvrir des sessions.">
-        <div className="flex flex-wrap items-center justify-between gap-4">
+        <div className="flex flex-wrap justify-between items-center gap-4">
           <div>
             <p className="text-xs uppercase tracking-[0.4em] text-white/50">Code actuel</p>
             <p className="text-4xl font-mono text-white">{codeMeta.code}</p>
